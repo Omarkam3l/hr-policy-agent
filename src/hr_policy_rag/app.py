@@ -25,6 +25,11 @@ if _SRC_DIR not in sys.path:
 import gradio as gr
 from gradio import ChatMessage
 
+try:
+    import spaces  # Available on Hugging Face ZeroGPU Spaces
+except ImportError:
+    spaces = None
+
 from hr_policy_rag.assisstant import config
 from hr_policy_rag.assisstant.logging_config import configure_logging
 from hr_policy_rag.assisstant.pipeline import ask, build_hr_assistant
@@ -543,6 +548,11 @@ EMPTY_PLACEHOLDER_HTML = """
 """
 
 
+def _gpu_decorator(fn):
+    return spaces.GPU(duration=60)(fn) if spaces is not None else fn
+
+
+@_gpu_decorator
 def respond(
     message: str,
     history: list[dict | ChatMessage],
