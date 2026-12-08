@@ -1,0 +1,36 @@
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Virtual environments, Python caches & local tool state
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.langgraph_api/
+
+# Git, IDE & build artifacts
+.git/
+.gitignore
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
+
+# Dev/eval/deploy metadata not needed inside the runtime container
+results/
+hr-policy-qa.json
+langgraph.json
+src/hr_policy_rag/langgraph.json
+render.yaml
+compose.yaml
+docker-compose*.yml
+uv.lock
+README.md
+*.md

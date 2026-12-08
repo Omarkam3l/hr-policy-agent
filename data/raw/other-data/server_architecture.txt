@@ -1,0 +1,11 @@
+NORTHSTAR ORBIT — PRODUCTION SERVER ARCHITECTURE SPECIFICATION
+Owner: Site Reliability Engineering | Last Updated: October 2026
+
+1. CLOUD REGIONS & FAILOVER
+Primary production workloads run in AWS us-east-1 (N. Virginia) with active-passive disaster recovery in AWS us-west-2 (Oregon). Recovery Time Objective (RTO) is 15 minutes; Recovery Point Objective (RPO) is 5 minutes.
+
+2. COMPUTE & KUBERNETES
+Application microservices run on Amazon EKS (Kubernetes 1.31) across 18 m6i.2xlarge worker nodes distributed across three Availability Zones, fronted by Cloudflare WAF and AWS Application Load Balancers.
+
+3. DATA LAYER
+Primary transactional database: PostgreSQL 16 on Amazon RDS (db.r6g.4xlarge, Multi-AZ, gp3 encrypted storage). Caching and rate-limiting layer: Amazon ElastiCache for Redis 7.2 (cluster mode enabled, 3 shards).

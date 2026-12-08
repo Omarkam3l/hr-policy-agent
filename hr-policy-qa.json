@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "question": "How many days of annual leave do full-time employees get, and does the allowance increase after 3 or 5 years?",
+    "expected_category": "annual_leave",
+    "source_file": "annual_leave_policy.txt",
+    "reference_answer": "Full-time employees receive 20 business days (160 hours) of paid annual leave per calendar year, accrued at 1.67 days per month. After 3 full years of continuous service, the allowance increases to 23 business days, and after 5 full years it increases to 25 business days."
+  },
+  {
+    "id": 2,
+    "question": "How many unused vacation days can I carry over to next year, when do they expire, and how much notice do I need to take 5 consecutive days off?",
+    "expected_category": "annual_leave",
+    "source_file": "annual_leave_policy.txt",
+    "reference_answer": "You can carry over up to 5 unused business days (40 hours) into the next calendar year, and they must be used by March 31 or they are forfeited. Because 5 consecutive days is 4 or more consecutive business days, you must submit your request in Workday at least 15 business days in advance."
+  },
+  {
+    "id": 3,
+    "question": "When do I need to provide a doctor's note for sick leave, and can I use sick days for mental health or caring for a family member?",
+    "expected_category": "sick_leave",
+    "source_file": "sick_leave_policy.txt",
+    "reference_answer": "A medical note from a licensed healthcare provider is required for sick leave lasting more than 3 consecutive business days (4 or more consecutive days). Up to 3 of your 10 annual sick days may be used for mental health recovery or to care for an immediate family member (spouse, domestic partner, child, or parent)."
+  },
+  {
+    "id": 4,
+    "question": "Which days are mandatory in the Austin office for hybrid employees, what are our core hours, and what remote work stipends do we receive?",
+    "expected_category": "remote_work",
+    "source_file": "remote_work_policy.txt",
+    "reference_answer": "Hybrid employees (living within 40 miles of the Austin HQ) must work on-site on Tuesday and Wednesday. Core Collaboration Hours are 10:00 AM to 3:00 PM Central Time, Monday through Friday. Full-time employees receive a one-time $750 home office setup stipend (available after 30 days, redeemed via Ramp within 12 months) and a $65 monthly internet stipend via payroll."
+  },
+  {
+    "id": 5,
+    "question": "How many days per year can I work from another state or country, and how far in advance do I need to request it?",
+    "expected_category": "remote_work",
+    "source_file": "remote_work_policy.txt",
+    "reference_answer": "Employees in good standing may use the Work-From-Anywhere (WFA) allowance for up to 20 business days per calendar year. Requests must be submitted in Workday at least 14 calendar days in advance and approved by both your direct manager and IT Security."
+  },
+  {
+    "id": 6,
+    "question": "What is the deadline to submit expense reports in Ramp, when is an itemized receipt required, and what are the daily travel meal limits?",
+    "expected_category": "expense_reimbursement",
+    "source_file": "expense_reimbursement_policy.txt",
+    "reference_answer": "Expenses must be submitted in Ramp within 30 calendar days of the transaction date (claims over 60 days are automatically declined without CFO approval). Itemized receipts are mandatory for any single expense of $25 or more. Daily travel meal caps are $75 per day for domestic travel and $100 per day for international travel."
+  },
+  {
+    "id": 7,
+    "question": "I'm booking a 7-hour international flight to London. Can I fly Premium Economy, and what is the nightly hotel rate cap there?",
+    "expected_category": "expense_reimbursement",
+    "source_file": "expense_reimbursement_policy.txt",
+    "reference_answer": "Yes, Premium Economy is permitted for flights lasting 6 hours or longer with advance manager approval. Because London is a designated Tier-1 high-cost city (alongside New York, San Francisco, and Tokyo), the hotel lodging cap is $325 per night excluding taxes (compared to the $250 standard cap)."
+  },
+  {
+    "id": 8,
+    "question": "How long is the new-hire probationary period, can it be extended, and what is the notice period during probation?",
+    "expected_category": "onboarding_probation",
+    "source_file": "onboarding_probation_policy.txt",
+    "reference_answer": "The probationary period lasts 90 calendar days from the start date. It may be extended once by up to 30 additional calendar days (maximum 120 days total) with written notice and a 30-day action plan. During probation, either the company or the employee may terminate employment with 5 business days of written notice."
+  },
+  {
+    "id": 9,
+    "question": "What rating and tenure do I need to be eligible for an annual merit increase, and when is an employee placed on a PIP?",
+    "expected_category": "performance_review",
+    "source_file": "performance_review_policy.txt",
+    "reference_answer": "Merit increase eligibility requires at least 6 months of continuous tenure by December 31 and an annual rating of 3 (Meets Expectations) or higher on the 1–4 scale. An employee is placed on a 60-calendar-day Performance Improvement Plan (PIP) if they receive an annual rating of 1 (Below Expectations) or two consecutive annual ratings of 2 (Developing / Partially Meets)."
+  },
+  {
+    "id": 10,
+    "question": "What percentage of health insurance premiums does Northstar Orbit pay for employees and dependents, and how much does the company contribute to an HSA?",
+    "expected_category": "health_insurance",
+    "source_file": "health_insurance_benefits.txt",
+    "reference_answer": "Northstar Orbit pays 90% of monthly medical, dental, and vision premiums for the employee and 75% for eligible dependents. For employees enrolled in the HDHP, the company contributes $1,200 per year for individual coverage or $2,400 per year for family coverage to an HSA, deposited in equal quarterly installments."
+  },
+  {
+    "id": 11,
+    "question": "When is Open Enrollment, how long do I have to report a Qualifying Life Event, and how many free counseling sessions does the EAP cover?",
+    "expected_category": "health_insurance",
+    "source_file": "health_insurance_benefits.txt",
+    "reference_answer": "Annual Open Enrollment runs from November 1 to November 15 for coverage starting January 1. Qualifying Life Events (QLEs) must be reported with documentation to People Operations within 30 calendar days. The free 24/7 Employee Assistance Program (EAP) includes up to 8 free confidential counseling sessions per issue per year."
+  },
+  {
+    "id": 12,
+    "question": "A software vendor offered me a $75 Amazon gift card and dinner valued at $120. Am I allowed to accept either under the Code of Conduct?",
+    "expected_category": "code_of_conduct",
+    "source_file": "code_of_conduct_ethics.txt",
+    "reference_answer": "No, you cannot accept either. Cash or cash equivalents—including gift cards of any dollar amount—are strictly prohibited. Meals or gifts from vendors cannot exceed $100 in fair market value per occurrence (or $250 cumulative per calendar year from a single source), so the $120 dinner also exceeds the limit."
+  },
+  {
+    "id": 13,
+    "question": "What are the password length and screen lock rules for company laptops, and how quickly must I report a stolen laptop?",
+    "expected_category": "it_security",
+    "source_file": "it_security_device_policy.txt",
+    "reference_answer": "Corporate passwords must be at least 14 characters long and stored in 1Password with Okta MFA enabled. Laptops must auto-lock after 5 minutes of inactivity, and critical security patches must be installed within 72 hours. A lost or stolen device must be reported to IT Security (security@northstarorbit.com or #it-helpdesk) within 4 hours of discovery."
+  },
+  {
+    "id": 14,
+    "question": "How much notice do Managers need to give when resigning compared to ICs, how soon must remote employees return hardware, and when does health insurance end?",
+    "expected_category": "resignation_offboarding",
+    "source_file": "resignation_offboarding_policy.txt",
+    "reference_answer": "Managers, Directors, and VPs are expected to provide 20 business days (4 weeks) of written notice, whereas permanent Individual Contributors provide 10 business days (2 weeks). Remote employees must ship company hardware back using the prepaid FedEx kit within 5 business days of their termination date. Health insurance remains active through the last day of the calendar month in which employment ends."
+  },
+  {
+    "id": 15,
+    "question": "What was Northstar Orbit's total net-new ARR booked and average contract value in Q3 2026?",
+    "expected_category": "OUT_OF_SCOPE",
+    "source_file": "NONE / NOT_FOUND",
+    "reference_answer": "NOT_FOUND: This question asks about quarterly commercial sales figures, which are outside the scope of Northstar Orbit's HR policy knowledge base."
+  },
+  {
+    "id": 16,
+    "question": "What is the total amount due and payment due date on Apex Cloud Solutions invoice #INV-2026-8841?",
+    "expected_category": "OUT_OF_SCOPE",
+    "source_file": "NONE / NOT_FOUND",
+    "reference_answer": "NOT_FOUND: Vendor invoices and Accounts Payable records are outside the scope of Northstar Orbit's HR policy knowledge base."
+  },
+  {
+    "id": 17,
+    "question": "How much budget is allocated to the Q4 2026 Orbit Elevate marketing campaign and how many MQLs is it targeting?",
+    "expected_category": "OUT_OF_SCOPE",
+    "source_file": "NONE / NOT_FOUND",
+    "reference_answer": "NOT_FOUND: Marketing campaign budgets and lead targets are outside the scope of Northstar Orbit's HR policy knowledge base."
+  },
+  {
+    "id": 18,
+    "question": "What AWS EC2 instance types, RDS database specs, and RTO/RPO targets does Northstar Orbit use in production?",
+    "expected_category": "OUT_OF_SCOPE",
+    "source_file": "NONE / NOT_FOUND",
+    "reference_answer": "NOT_FOUND: Production cloud infrastructure and server architecture specifications are outside the scope of Northstar Orbit's HR policy knowledge base."
+  }
+]

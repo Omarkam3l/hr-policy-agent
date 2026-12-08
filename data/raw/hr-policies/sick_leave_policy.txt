@@ -1,0 +1,17 @@
+NORTHSTAR ORBIT — SICK LEAVE POLICY
+Policy ID: HR-POL-002 | Category: sick_leave | Effective Date: January 1, 2026
+
+1. ENTITLEMENT AND ALLOCATION
+Northstar Orbit grants all regular full-time employees 10 paid sick days (80 hours) per calendar year. Sick leave is front-loaded in full on January 1 each year. New employees hired mid-year receive a prorated balance based on the remaining full months in the calendar year. Unused sick days do not carry over into the next calendar year and are not paid out upon resignation or termination.
+
+2. PERMITTED USES
+Paid sick leave may be used for personal physical illness, injury, preventive medical or dental appointments, and recovery from outpatient procedures. Up to 3 of the 10 annual sick days may also be used as mental health recovery days or to care for an immediate family member, defined as a spouse, domestic partner, child, or parent.
+
+3. NOTIFICATION PROCEDURE
+Employees who are unable to work due to illness must notify their direct manager via Slack or email at least 1 hour before their scheduled start time, or as soon as reasonably possible in a medical emergency. Employees must also log the sick leave absence in Workday within 24 hours of taking the day off.
+
+4. MEDICAL CERTIFICATION THRESHOLD
+No doctor's note is required for short-term absences of 1 to 3 consecutive business days. However, a medical certificate or return-to-work note from a licensed healthcare provider is mandatory for any sick leave lasting more than 3 consecutive business days (4 or more consecutive business days). Medical notes must be uploaded confidentially to People Operations via Workday and should not include sensitive diagnostic details.
+
+5. EXTENDED ILLNESS AND DISABILITY TRANSITION
+If an employee requires more than 10 consecutive business days away from work due to a serious health condition, People Operations will initiate a transition to Northstar Orbit's Short-Term Disability (STD) program and applicable statutory leave protections (such as FMLA). Employees should contact hr@northstarorbit.com as soon as an extended absence is anticipated.

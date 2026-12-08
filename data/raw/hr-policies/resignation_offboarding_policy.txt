@@ -1,0 +1,17 @@
+NORTHSTAR ORBIT — RESIGNATION & OFFBOARDING POLICY
+Policy ID: HR-POL-010 | Category: resignation_offboarding | Effective Date: January 1, 2026
+
+1. VOLUNTARY RESIGNATION NOTICE PERIODS
+Permanent employees in Individual Contributor (IC) roles are expected to provide at least 10 business days (2 weeks) of written notice prior to their final working day. Employees in Manager, Director, or Vice President roles are expected to provide at least 20 business days (4 weeks) of written notice to support leadership transition. Employees still in their 90-day probationary period provide 5 business days of written notice.
+
+2. RESIGNATION SUBMISSION AND EXIT INTERVIEW
+Resignation letters must be submitted in writing to both the direct manager and People Operations at hr@northstarorbit.com, stating the intended last day of work. People Operations will schedule a confidential 30-minute exit interview during the employee's final week to gather feedback on workplace experience.
+
+3. COMPANY ASSET RETURN
+All company-issued equipment—including laptops, chargers, monitors purchased with company funds, hardware security keys (YubiKeys), and office access badges—must be returned in good condition. Austin hybrid employees return hardware to IT on their final working day. Remote employees must ship all equipment back using the prepaid FedEx return kit provided by IT within 5 business days of their termination date.
+
+4. SYSTEM ACCESS REVOCATION
+To protect corporate security, IT revokes single sign-on (Okta), email, Slack, GitHub, and VPN access at 5:00 PM Central Time on the departing employee's final working day. In the case of involuntary terminations, system access is revoked immediately upon notification.
+
+5. FINAL PAYCHECK AND BENEFITS CONTINUATION
+The final paycheck—including all earned wages and any eligible accrued, unused annual leave—is issued on the next regular payroll cycle or earlier where required by state law. Medical, dental, and vision insurance coverage remains active through the last day of the calendar month in which employment ends. COBRA continuation election notices are mailed by our benefits administrator within 14 calendar days of separation.

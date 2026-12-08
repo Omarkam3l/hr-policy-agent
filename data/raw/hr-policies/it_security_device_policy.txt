@@ -1,0 +1,17 @@
+NORTHSTAR ORBIT — IT SECURITY & ACCEPTABLE DEVICE POLICY
+Policy ID: HR-POL-009 | Category: it_security | Effective Date: January 1, 2026
+
+1. COMPANY-ISSUED HARDWARE AND PERSONAL DEVICES
+Northstar Orbit provides every full-time employee with a managed corporate laptop (MacBook Pro or Lenovo ThinkPad) configured with full-disk encryption (FileVault or BitLocker) and endpoint detection and response (EDR) software. Employees are prohibited from storing company source code, customer personally identifiable information (PII), or confidential financial records on personal computers or personal cloud drives.
+
+2. AUTHENTICATION AND PASSWORD STANDARDS
+Multi-Factor Authentication (MFA) via Okta is mandatory for all corporate applications and email accounts. Corporate passwords must be at least 14 characters long, unique per service, and stored exclusively inside the company-provisioned 1Password vault. Sharing credentials or disabling MFA is a serious policy violation.
+
+3. SCREEN LOCKS AND SECURITY PATCHING
+All corporate laptops must automatically lock after 5 minutes of inactivity and require password or biometric re-authentication. Operating system updates and critical security patches pushed by IT must be installed within 72 hours of release.
+
+4. LOST OR STOLEN DEVICES
+If a company-issued laptop, security key, or mobile device containing corporate email is lost or stolen, the employee must notify IT Security at security@northstarorbit.com or in the #it-helpdesk Slack channel within 4 hours of discovery. Immediate reporting enables IT to lock the device and execute a remote wipe to protect company data.
+
+5. APPROVED SOFTWARE, AI TOOLS, AND HARDWARE REFRESH
+Employees may only install software approved in the Northstar Self-Service catalog. Uploading confidential internal documents to unapproved public generative AI services is prohibited; employees must use only the company-provisioned enterprise AI workspace. Corporate laptops are eligible for standard hardware refresh every 3 years (36 months).

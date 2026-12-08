@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "hr_policy_assistant": "./src/hr_policy_rag/assisstant/langgraph_studio.py:graph"
+  },
+  "env": "./.env"
+}

@@ -1,0 +1,27 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: src/hr_policy_rag/Dockerfile
+    container_name: hr-policy-rag-app
+    ports:
+      - "${PORT:-7860}:7860"
+    env_file:
+      - .env
+    environment:
+      PORT: "7860"
+      GRADIO_SERVER_NAME: "0.0.0.0"
+      GUARDRAIL_PROVIDER: "safeguard"
+    restart: unless-stopped
+
+  ingest:
+    build:
+      context: .
+      dockerfile: src/hr_policy_rag/Dockerfile
+    profiles:
+      - tools
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data:ro
+    command: ["python", "-m", "hr_policy_rag.assisstant.ingest"]

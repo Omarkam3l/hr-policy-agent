@@ -1,0 +1,31 @@
+python-dotenv
+numpy
+requests
+
+# orchestration (LangChain 1.x — agent.py uses `from langchain.agents import create_agent`)
+langchain>=1.0,<2
+langchain-core>=1.0,<2
+langchain-community
+langchain-text-splitters
+langgraph>=0.2
+
+# LLM — LiteLLM Router (Groq primary + NVIDIA NIM fallback) & OpenAI-compatible clients
+langchain-litellm
+langchain-openai
+
+# vector store — Qdrant Cloud (dense + sparse/BM25 hybrid)
+langchain-qdrant
+qdrant-client>=1.20.0
+fastembed
+
+# document ingestion — Backblaze B2 (S3-compatible) + multi-format parsing (pdf/docx/pptx)
+boto3
+pypdf
+python-docx
+python-pptx
+
+# web app
+gradio>=6.0
+
+# LangSmith — request tracing
+langsmith

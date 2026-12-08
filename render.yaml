@@ -1,0 +1,52 @@
+services:
+  - type: web
+    name: hr-policy-rag
+    runtime: python
+    region: frankfurt
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/hr_policy_rag/app.py
+    healthCheckPath: /
+    envVars:
+      - key: PYTHONPATH
+        value: src
+      - key: GRADIO_SERVER_NAME
+        value: 0.0.0.0
+      - key: GUARDRAIL_PROVIDER
+        value: safeguard
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_GUARDRAIL_API_KEY
+        sync: false
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: QDRANT_URL
+        sync: false
+      - key: QDRANT_API_KEY
+        sync: false
+      - key: QDRANT_COLLECTION_NAME
+        value: hr_policies
+      - key: QDRANT_NOISY_COLLECTION_NAME
+        value: hr_policies_noisy_demo
+      - key: JINA_API_KEY
+        sync: false
+      - key: LANGSMITH_TRACING
+        value: "true"
+      - key: LANGSMITH_ENDPOINT
+        value: https://api.smith.langchain.com
+      - key: LANGSMITH_API_KEY
+        sync: false
+      - key: LANGSMITH_PROJECT
+        value: hr-policy-assistant
+      - key: B2_KEY_ID
+        sync: false
+      - key: B2_APPLICATION_KEY
+        sync: false
+      - key: B2_BUCKET_NAME
+        value: hr-policy
+      - key: B2_ENDPOINT_URL
+        value: https://s3.us-east-005.backblazeb2.com
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: ENABLE_WEB_SEARCH
+        value: "true"

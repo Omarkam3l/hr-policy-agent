@@ -1,0 +1,17 @@
+NORTHSTAR ORBIT — CODE OF CONDUCT & ETHICS POLICY
+Policy ID: HR-POL-008 | Category: code_of_conduct | Effective Date: January 1, 2026
+
+1. WORKPLACE RESPECT AND ANTI-HARASSMENT
+Northstar Orbit maintains a strict zero-tolerance policy toward harassment, discrimination, bullying, and retaliation based on any protected characteristic. All employees are required to complete the annual Ethics and Anti-Harassment training course by October 31 each year.
+
+2. CONFLICTS OF INTEREST
+Employees must act in the best interest of Northstar Orbit and avoid situations where personal interests conflict with company duties. Employees must disclose any outside employment, advisory or board memberships, or personal financial interest exceeding 5% ownership in any vendor, customer, or competitor. Disclosures must be submitted via the Conflict Disclosure Form in Workday within 10 business days of the conflict arising.
+
+3. GIFTS, MEALS, AND HOSPITALITY
+Employees may not solicit or accept gifts, entertainment, or hospitality from vendors, prospects, or clients that exceed $100 in fair market value per occurrence, or $250 in cumulative value per calendar year from a single external source. Accepting cash or cash equivalents (such as gift cards or prepaid debit cards) of any dollar amount is strictly prohibited.
+
+4. CONFIDENTIALITY AND DATA HANDLING
+Non-public company information, customer records, pricing models, and employee personal data must be safeguarded at all times. Employees must never disclose confidential data externally without an executed NDA and must never paste proprietary or customer information into unapproved public AI tools.
+
+5. WHISTLEBLOWER REPORTING AND NON-RETALIATION
+Any employee who witnesses or suspects a violation of this Code should report it immediately to People Operations, Legal, or anonymously via the 24/7 Northstar Ethics Hotline (ethics@northstarorbit.com). HR and Legal will acknowledge and initiate an investigation within 5 business days. Northstar Orbit strictly prohibits retaliation against anyone who makes a good-faith report.
